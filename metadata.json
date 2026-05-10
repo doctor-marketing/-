@@ -1,0 +1,8 @@
+{
+  "name": "Remix: مرايتي",
+  "description": "AI-powered personal growth and self-discovery platform. منصة تطوير ذاتي واكتشاف عميق مدعومة بالذكاء الاصطناعي.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
